@@ -1,0 +1,16 @@
+Model: BasicCNN
+Test Images: 452
+Accuracy: 0.8805
+Precision: 0.8613
+Recall: 0.8499
+F1-score: 0.8552
+
+                precision    recall  f1-score   support
+
+       Empty_0       0.79      0.74      0.76        68
+Half_Filled_50       0.87      0.88      0.88       198
+Nearly_Full_90       0.92      0.94      0.93       186
+
+      accuracy                           0.88       452
+     macro avg       0.86      0.85      0.86       452
+  weighted avg       0.88      0.88      0.88       452

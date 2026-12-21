@@ -1,2 +1,6 @@
-
-c_ccm_rgb_000000_002999.zip
+.venv/
+__pycache__/
+*.pyc
+dataset/
+data/
+*.zip
